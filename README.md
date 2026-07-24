@@ -1,3 +1,4 @@
 # lalala
-a git repo<br>
-by grishma
+a Git Repository<br>
+by Grishma 
+
